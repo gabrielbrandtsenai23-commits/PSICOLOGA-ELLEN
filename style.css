@@ -1,0 +1,370 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Inter', sans-serif;
+    background:#F5F1EB;
+    color:#333;
+    overflow-x:hidden;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* HEADER */
+
+header{
+    background:white;
+    padding:20px 0;
+    box-shadow:0 2px 10px rgba(0,0,0,.05);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo h2{
+    color:#0D2B66;
+    font-family:'Poppins', sans-serif;
+}
+
+.logo span{
+    font-size:14px;
+    color:#666;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#0D2B66;
+}
+
+.btn-menu{
+    text-decoration:none;
+    border:2px solid #D8B04C;
+    color:#0D2B66;
+    padding:10px 20px;
+    border-radius:30px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn-menu:hover{
+    background:#D8B04C;
+    color:white;
+}
+
+/* HERO */
+
+.hero{
+    padding:90px 0;
+}
+
+.hero-content{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:60px;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h1{
+    font-family:'Poppins', sans-serif;
+    font-size:52px;
+    line-height:1.2;
+    color:#0D2B66;
+    margin-bottom:25px;
+}
+
+.hero-text p{
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.buttons{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.btn-primary{
+    background:#D8B04C;
+    color:white;
+    text-decoration:none;
+    padding:15px 28px;
+    border-radius:10px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn-primary:hover{
+    transform:translateY(-2px);
+}
+
+.btn-secondary{
+    border:2px solid #0D2B66;
+    color:#0D2B66;
+    text-decoration:none;
+    padding:15px 28px;
+    border-radius:10px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn-secondary:hover{
+    background:#0D2B66;
+    color:white;
+}
+
+.hero-image{
+    flex:1;
+}
+
+.hero-image img{
+    width:100%;
+    border-radius:20px;
+    box-shadow:0 15px 30px rgba(0,0,0,.1);
+    display:block;
+}
+
+/* SEÇÕES */
+
+.sobre,
+.beneficios,
+.cta{
+    padding:100px 0;
+}
+
+.sobre h2,
+.servicos h2,
+.beneficios h2,
+.cta h2{
+    text-align:center;
+    color:#0D2B66;
+    font-family:'Poppins', sans-serif;
+    margin-bottom:30px;
+    font-size:40px;
+}
+
+.sobre p{
+    max-width:800px;
+    margin:15px auto;
+    text-align:center;
+    line-height:1.8;
+}
+
+/* SERVIÇOS */
+
+.servicos{
+    padding:100px 0;
+    background:white;
+}
+
+.cards{
+    margin-top:50px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#F5F1EB;
+    padding:35px;
+    border-radius:20px;
+    border:1px solid #e6ddd2;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#0D2B66;
+    margin-bottom:15px;
+}
+
+/* BENEFÍCIOS */
+
+.lista-beneficios{
+    margin-top:40px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.lista-beneficios div{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 3px 10px rgba(0,0,0,.05);
+}
+
+/* CTA */
+
+.cta{
+    text-align:center;
+    background:#0D2B66;
+    color:white;
+}
+
+.cta h2{
+    color:white;
+}
+
+.cta p{
+    margin:20px 0 40px;
+    font-size:18px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#F5F1EB;
+    color:#0D2B66;
+    text-align:center;
+    padding:25px;
+    border-top:1px solid #e6ddd2;
+}
+
+/* TABLET */
+
+@media (max-width: 992px){
+
+    .hero-content{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-text h1{
+        font-size:42px;
+    }
+
+    .buttons{
+        justify-content:center;
+    }
+}
+
+/* CELULAR */
+
+@media (max-width: 768px){
+
+    header{
+        padding:15px 0;
+    }
+
+    nav{
+        display:none;
+    }
+
+    .btn-menu{
+        display:none;
+    }
+
+    .hero{
+        padding:60px 0;
+    }
+
+    .hero-content{
+        flex-direction:column;
+        gap:40px;
+        text-align:center;
+    }
+
+    .hero-text h1{
+        font-size:32px;
+        line-height:1.3;
+    }
+
+    .hero-text p{
+        font-size:16px;
+        line-height:1.7;
+    }
+
+    .buttons{
+        flex-direction:column;
+        width:100%;
+    }
+
+    .btn-primary,
+    .btn-secondary{
+        width:100%;
+        text-align:center;
+    }
+
+    .sobre,
+    .servicos,
+    .beneficios,
+    .cta{
+        padding:70px 0;
+    }
+
+    .sobre h2,
+    .servicos h2,
+    .beneficios h2,
+    .cta h2{
+        font-size:30px;
+    }
+
+    .cards{
+        grid-template-columns:1fr;
+    }
+
+    .lista-beneficios{
+        grid-template-columns:1fr;
+    }
+}
+
+/* CELULARES PEQUENOS */
+
+@media (max-width: 480px){
+
+    .hero-text h1{
+        font-size:28px;
+    }
+
+    .hero-text p{
+        font-size:15px;
+    }
+
+    .sobre h2,
+    .servicos h2,
+    .beneficios h2,
+    .cta h2{
+        font-size:26px;
+    }
+
+    .card{
+        padding:25px;
+    }
+}
